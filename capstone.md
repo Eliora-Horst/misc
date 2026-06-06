@@ -1,0 +1,10 @@
+# Digital Critical Edition for WordPress
+## Capstone Project for Master of Arts in Digital Humanities
+
+### Landscape Scan
+When observing various current digital editions, one key aspect is abundantly clear: the creators of these editions do not have the time, and often do not have the skill, to create a fully functional and well-designed interface.  Most of the projects are rich with scholarship, but do not have a fundamental understanding of how to present their work.  These digital editions are often so focused on the scholarship side of development that not only is the website design left as an afterthought, but so is the user.  Many of the projects are frustrating to use, as they seem to be designed for the people who created them, and not the intended user.
+
+Many digital editions still rely on adapting design from static or print editions rather than taking advantage of the digital medium to create an entirely new textual experience.  There is a lack of innovation that utilizes the digital in order to create an entirely new way of interacting and experiencing the text that only a digital edition could offer.  The design itself, from font choice to color scheme, is more indicative of a website from the early 2000s than a current scholarly source.  This presents a major issue when it comes to drawing in outside readers and users.  A website that appears outdated, both in terms of design and interface, often implies a lack of credibility and security.  Images, if there are any, are often either too small to be usable, or not well integrated.  Text is sometimes too small to be legible, making for an uncomfortable reading experience.  Notes and glosses are often placed in odd locations that make them more difficult for the reader to use.  The following are examples of current digital editions available for viewing online.
+
+#### 1.1 The University of Rochester’s TEAMS
+![A bowl of ice cream](https://example.com/image_1.jpg "This is a delicious bowl of ice cream.")
